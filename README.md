@@ -10,7 +10,7 @@
 | **Süre** | 5–7 dakika |
 | **Zorluk** | Orta |
 | **Hedeflenen kazanım** | Kamuya açık alanlardaki yapıştırma/sahte QR kodların tehlikeleri ve yönlendirilen alan adını açmadan kontrol etme alışkanlığı. |
-| **Sorumlu** | _(doldurulacak)_ |
+| **Sorumlu** | Ümmügülsüm Söğüt |
 | **Son teslim** | 15 Ocak 2027 |
 
 Detaylı görev tanımı: [docs/gorev-tanimi.pdf](docs/gorev-tanimi.pdf)
